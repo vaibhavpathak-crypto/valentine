@@ -1,0 +1,234 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8">\
+<title>For Aanchal \uc0\u10084 \u65039 </title>\
+\
+<style>\
+body \{\
+  margin: 0;\
+  height: 100vh;\
+  background: linear-gradient(#fff0f5, #ffe6ee);\
+  display: flex;\
+  justify-content: center;\
+  align-items: center;\
+  font-family: Arial, sans-serif;\
+  text-align: center;\
+  overflow: hidden;\
+\}\
+\
+.box \{\
+  width: 90%;\
+  max-width: 360px;\
+\}\
+\
+h1 \{\
+  color: #ff3366;\
+  font-size: 24px;\
+\}\
+\
+p \{\
+  color: #333;\
+  font-size: 17px;\
+  line-height: 1.5;\
+\}\
+\
+.buttons \{\
+  margin-top: 30px;\
+  display: flex;\
+  justify-content: space-between;\
+\}\
+\
+button \{\
+  padding: 12px 24px;\
+  font-size: 16px;\
+  border-radius: 25px;\
+  border: none;\
+  cursor: pointer;\
+\}\
+\
+#yes \{\
+  background: #ff3366;\
+  color: white;\
+\}\
+\
+#no \{\
+  background: white;\
+  color: #ff3366;\
+  border: 2px solid #ff3366;\
+  position: relative;\
+\}\
+\
+/* hearts */\
+.heart \{\
+  position: absolute;\
+  bottom: -20px;\
+  font-size: 20px;\
+  animation: float 6s linear infinite;\
+  opacity: 0.7;\
+\}\
+\
+@keyframes float \{\
+  to \{\
+    transform: translateY(-110vh);\
+    opacity: 0;\
+  \}\
+\}\
+</style>\
+</head>\
+\
+<body>\
+\
+<audio id="music" loop>\
+  <source src="https://cdn.pixabay.com/download/audio/2023/03/06/audio_5c6a4b4d77.mp3" type="audio/mpeg">\
+</audio>\
+\
+<div class="box" id="box">\
+  <h1>Quick question, Aanchal \uc0\u10084 \u65039 </h1>\
+  <p>Will you be my Valentine?</p>\
+\
+  <div class="buttons">\
+    <button id="yes" onclick="next()">Yes</button>\
+    <button id="no" onclick="nope()">No</button>\
+  </div>\
+</div>\
+\
+<script>\
+let step = 0;\
+let musicStarted = false;\
+\
+function startMusic() \{\
+  if (!musicStarted) \{\
+    document.getElementById("music").play();\
+    musicStarted = true;\
+  \}\
+\}\
+\
+function nope() \{\
+  const no = document.getElementById("no");\
+  no.style.transform = `translate($\{Math.random()*120 - 60\}px, $\{Math.random()*80 - 40\}px)`;\
+\}\
+\
+function next() \{\
+  startMusic();\
+  step++;\
+  const b = document.getElementById("box");\
+\
+  if (step === 1) \{\
+    b.innerHTML = `\
+      <h1>17th December 2025</h1>\
+      <p>\
+        We started talking.<br>\
+        No rush.<br>\
+        No promises.<br>\
+        Just curiosity.\
+      </p>\
+      <div class="buttons">\
+        <button id="yes" onclick="next()">Hmm</button>\
+        <button id="no" onclick="nope()">Too soon</button>\
+      </div>\
+    `;\
+  \}\
+\
+  else if (step === 2) \{\
+    b.innerHTML = `\
+      <h1>You were clear</h1>\
+      <p>\
+        \'93You can\'92t expect a meeting<br>\
+        in 2\'963 weeks.\'94<br><br>\
+        Fair.<br>\
+        So I didn\'92t rush.\
+      </p>\
+      <div class="buttons">\
+        <button id="yes" onclick="next()">Go on</button>\
+        <button id="no" onclick="nope()">Still listening</button>\
+      </div>\
+    `;\
+  \}\
+\
+  else if (step === 3) \{\
+    b.innerHTML = `\
+      <h1>I tried anyway</h1>\
+      <p>\
+        Effort.<br>\
+        Patience.<br>\
+        Consistency.<br><br>\
+        Not to impress you.<br>\
+        Just to be honest.\
+      </p>\
+      <div class="buttons">\
+        <button id="yes" onclick="next()">Okay\'85</button>\
+        <button id="no" onclick="nope()">Prove it</button>\
+      </div>\
+    `;\
+  \}\
+\
+  else if (step === 4) \{\
+    b.innerHTML = `\
+      <h1>Then you said this</h1>\
+      <p>\
+        \'93I appreciate the effort.<br>\
+        That\'92s why we\'92ll meet.\'94<br><br>\
+        That sentence mattered.\
+      </p>\
+      <div class="buttons">\
+        <button id="yes" onclick="next()">I remember</button>\
+        <button id="no" onclick="nope()">You earned it</button>\
+      </div>\
+    `;\
+  \}\
+\
+  else if (step === 5) \{\
+    b.innerHTML = `\
+      <h1>22nd January 2026</h1>\
+      <p>\
+        First offline meeting.<br>\
+        Nervous smiles.<br>\
+        Real presence.<br><br>\
+        And that night\'85<br>\
+        you said yes.\
+      </p>\
+      <div class="buttons">\
+        <button id="yes" onclick="next()">\uc0\u10084 \u65039 </button>\
+        <button id="no" onclick="nope()">No turning back</button>\
+      </div>\
+    `;\
+  \}\
+\
+  else \{\
+    b.innerHTML = `\
+      <h1>Aanchal \uc0\u10084 \u65039 </h1>\
+      <p>\
+        This Valentine\'92s Day<br>\
+        isn\'92t about a question.<br><br>\
+        It\'92s about effort.<br>\
+        Timing.<br>\
+        And choosing each other.<br><br>\
+        I love you.<br><br>\
+        Will you be my Valentine?\
+      </p>\
+    `;\
+  \}\
+\}\
+\
+/* floating hearts */\
+setInterval(() => \{\
+  const h = document.createElement("div");\
+  h.className = "heart";\
+  h.innerHTML = "\uc0\u10084 \u65039 ";\
+  h.style.left = Math.random()*100 + "vw";\
+  h.style.fontSize = 14 + Math.random()*18 + "px";\
+  document.body.appendChild(h);\
+  setTimeout(() => h.remove(), 6000);\
+\}, 600);\
+</script>\
+\
+</body>\
+</html>}
